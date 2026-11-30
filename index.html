@@ -779,10 +779,10 @@
           <h3>Data and Automation Engineer</h3>
           <p class="org">Tektos Ecosystems Ltd — Hong Kong</p>
           <ul>
-            <li>Migrated 14 company websites from PHP/Joomla to static HTML/CSS/JS, moved every contact and newsletter form to n8n webhooks with email verification and spam protection, moved all company domains to Cloudflare DNS, and ran a security review of the legacy web server.</li>
-            <li>Repaired and extended the CRM and email-marketing automations between Zoho CRM, Brevo, and SharePoint in n8n: fixed five workflows (34/34 tests passing) and automated 5 of 7 manual list-management steps, so only verified, active contacts reach campaigns.</li>
-            <li>Rebuilt the business-card OCR tool as a web app for non-technical staff. n8n and Gemini read each card and return a CRM-ready Excel file and email report, with photos backed up to SharePoint through Power Automate; a 134-card batch dropped from 43 to 19.6 minutes, with 7/7 names and emails matching verified data.</li>
-            <li>Shipped every change through dev copies, test data, peer review, backups, and dry runs before any write to the CRM, and documented the work in reports and team presentations.</li>
+            <li>Built ETL pipelines in n8n that extract contacts from Zoho CRM, apply data-quality rules (deduplication, ZeroBounce email verification, employment status) and load only verified records into Brevo. This automated 5 of 7 manual list-management steps; I tested the webhooks and API calls in Postman, and all 34 of 34 pipeline tests passed.</li>
+            <li>Profiled the legacy MySQL 5.7 databases behind the company's IoT dashboard (a 118-table application schema plus a separate sensor-data database), identifying mixed utf8/utf8mb4 collations, MyISAM tables and undocumented cross-database dependencies ahead of migration to Amazon RDS. I designed the AWS target (ECS Fargate, EFS, RDS) and used Docker to reproduce the legacy stack locally.</li>
+            <li>Built a document-extraction pipeline that turns business-card photos into structured, CRM-ready records using Gemini, with outputs checked against verified data (7/7 matches). A 134-card batch ran 54% faster, dropping from 43 to 19.6 minutes.</li>
+            <li>Built Power BI reporting on email-verification usage, giving the team visibility into credit consumption across marketing lists.</li>
           </ul>
         </div>
       </div>
@@ -856,7 +856,7 @@
       </div>
       <div class="cap">
         <h4><svg class="ico"><use href="#i-cloud"/></svg>Cloud, data &amp; testing</h4>
-        <div class="items"><span>PostgreSQL</span><span>Supabase</span><span>MongoDB Atlas</span><span>GCP</span><span>AWS Bedrock</span><span>Cloudflare Workers</span><span>Vercel</span><span>Render</span><span>Docker</span><span>Playwright</span><span>GitHub Actions</span></div>
+        <div class="items"><span>PostgreSQL</span><span>MySQL</span><span>Supabase</span><span>MongoDB Atlas</span><span>GCP</span><span>AWS (RDS, ECS Fargate, EFS)</span><span>AWS Bedrock</span><span>Cloudflare Workers</span><span>Vercel</span><span>Render</span><span>Docker</span><span>Playwright</span><span>Postman</span><span>GitHub Actions</span><span>Power BI</span></div>
       </div>
     </div>
     <p style="font-family:var(--sans);font-size:.8rem;color:var(--ink-3);margin-top:1.4rem">Languages — Python · Java · JavaScript · SQL · C++</p>

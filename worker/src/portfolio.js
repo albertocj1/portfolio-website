@@ -81,10 +81,10 @@ A reinforcement-learning agent trained on OpenAI Gym's Taxi-v3 that learns pick-
 ## Experience & education
 
 ### Data and Automation Engineer — Tektos Ecosystems Ltd, Hong Kong (Oct 2026 – Present, current role)
-- Migrated 14 company websites from PHP/Joomla to static HTML/CSS/JS, moved every contact and newsletter form to n8n webhooks with email verification and spam protection, moved all company domains to Cloudflare DNS, and ran a security review of the legacy web server.
-- Repaired and extended the CRM and email-marketing automations between Zoho CRM, Brevo, and SharePoint in n8n: fixed five workflows (34/34 tests passing) and automated 5 of 7 manual list-management steps, so only verified, active contacts reach campaigns.
-- Rebuilt the business-card OCR tool as a web app for non-technical staff. n8n and Gemini read each card and return a CRM-ready Excel file and email report, with photos backed up to SharePoint through Power Automate; a 134-card batch dropped from 43 to 19.6 minutes, with 7/7 names and emails matching verified data.
-- Shipped every change through dev copies, test data, peer review, backups, and dry runs before any write to the CRM, and documented the work in reports and team presentations.
+- Built ETL pipelines in n8n that extract contacts from Zoho CRM, apply data-quality rules (deduplication, ZeroBounce email verification, employment status) and load only verified records into Brevo. This automated 5 of 7 manual list-management steps; Christian Joshua tested the webhooks and API calls in Postman, and all 34 of 34 pipeline tests passed.
+- Profiled the legacy MySQL 5.7 databases behind the company's IoT dashboard (a 118-table application schema plus a separate sensor-data database), identifying mixed utf8/utf8mb4 collations, MyISAM tables and undocumented cross-database dependencies ahead of migration to Amazon RDS. He designed the AWS target (ECS Fargate, EFS, RDS) and used Docker to reproduce the legacy stack locally.
+- Built a document-extraction pipeline that turns business-card photos into structured, CRM-ready records using Gemini, with outputs checked against verified data (7/7 matches). A 134-card batch ran 54% faster, dropping from 43 to 19.6 minutes.
+- Built Power BI reporting on email-verification usage, giving the team visibility into credit consumption across marketing lists.
 
 ### Freelance Full-Stack Developer — Exclusives PH, Manila Yacht Club event (Jul – Aug 2026)
 - Architected the RSVP and ticketing platform end to end with FastAPI, Supabase, and an interactive Three.js frontend that held up under live event traffic.
@@ -109,7 +109,7 @@ A reinforcement-learning agent trained on OpenAI Gym's Taxi-v3 that learns pick-
 - Machine learning & data: TensorFlow, Keras, scikit-learn, Pandas, NumPy, regression, classification, time-series, computer vision, reinforcement learning.
 - Backend & web: Python, FastAPI, REST APIs, React, TypeScript, Tailwind CSS, Three.js, HTML5, CSS3.
 - Automation & LLMs: n8n, OpenAI API, Gemini API, prompt engineering, structured JSON, Telegram Bot API, Zoho CRM, Brevo, Power Automate, SharePoint, Claude Code.
-- Cloud, data & testing: PostgreSQL, Supabase, MongoDB Atlas, GCP, AWS Bedrock, Cloudflare Workers, Vercel, Render, Docker, Playwright, GitHub Actions.
+- Cloud, data & testing: PostgreSQL, MySQL, Supabase, MongoDB Atlas, GCP, AWS (RDS, ECS Fargate, EFS), AWS Bedrock, Cloudflare Workers, Vercel, Render, Docker, Playwright, Postman, GitHub Actions, Power BI.
 - Languages: Python, Java, JavaScript, SQL, C++.
 
 ## Recognition
